@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+<defs>
+<linearGradient id="a" x1="100" y1="100" x2="1320" y2="760" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5EEAD4" stop-opacity="0"/><stop offset=".34" stop-color="#5EEAD4" stop-opacity=".22"/>
+<stop offset=".66" stop-color="#A78BFA" stop-opacity=".16"/><stop offset="1" stop-color="#F0ABFC" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="b" x1="250" y1="20" x2="1420" y2="800" gradientUnits="userSpaceOnUse">
+<stop stop-color="#93C5FD" stop-opacity="0"/><stop offset=".48" stop-color="#93C5FD" stop-opacity=".18"/>
+<stop offset=".78" stop-color="#6EE7B7" stop-opacity=".12"/><stop offset="1" stop-color="#6EE7B7" stop-opacity="0"/>
+</linearGradient><filter id="blur" x="-30%" y="-80%" width="160%" height="260%">
+<feGaussianBlur stdDeviation="42"/></filter></defs><g filter="url(#blur)">
+<path d="M-100 340C170 110 340 470 600 280S1050 90 1290 260s310 55 480-70v330c-220 180-360-30-570 20S820 720 570 530 140 610-100 700V340Z" fill="url(#a)"/>
+<path d="M-120 480C170 240 300 600 580 390s500-250 740-45 320 130 430 15v330c-240 115-390-80-590-5s-390 180-620 10S120 760-120 800V480Z" fill="url(#b)"/>
+</g></svg>
